@@ -1,1 +1,6 @@
-{"version":"1.10.30","versionCode":70,"apkUrl":"https://github.com/BDM012395/Universal-Player-Updates/releases/download/v1.10.30/Universal-Player.apk","releaseNotes":"Universal Player official update"}
+{
+  "version": "1.10.31",
+  "versionCode": 71,
+  "apkUrl": "https://github.com/BDM012395/Universal-Player-Updates/releases/download/v1.10.31/Universal-Player.apk",
+  "releaseNotes": "Universal Player: Android Open With support for video, audio, M3U and M3U8 files."
+}
