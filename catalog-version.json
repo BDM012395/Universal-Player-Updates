@@ -1,5 +1,6 @@
 {
-  "sportsVersion": 3,
+  "sportsVersion": 4,
   "extraIptvVersion": 1,
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-21",
+  "iptvVersion": 1
 }
