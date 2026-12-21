@@ -98,9 +98,13 @@ def build_source_catalog():
                     seen.add(url); collected.append((meta, url, title))
         except Exception as exc:
             failures.append(f"{source}: {exc}")
-    if successful == 0 or not collected:
-        raise RuntimeError("No IPTV source returned a usable playlist; keeping previous catalog.")
-    print(f"Fetched {len(collected)} unique streams from {successful} source(s).")
+    if successful == 0 or not collected or failures:
+        # Never publish a partial source snapshot: a temporary source outage must not
+        # make its otherwise healthy channels disappear from the shared catalog.
+        raise RuntimeError(
+            f"Only {successful}/6 IPTV sources refreshed successfully; keeping previous catalog."
+        )
+    print(f"Fetched {len(collected)} unique streams from all {successful} sources.")
     for failure in failures:
         print("SOURCE WARNING:", failure)
     return collected
