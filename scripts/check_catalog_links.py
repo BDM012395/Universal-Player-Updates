@@ -154,12 +154,12 @@ def probe(url):
     except Exception:
         return "unknown"
 
-def check(url, state):
+def check(url, state, known_result=None):
     key = hashlib.sha256(url.encode()).hexdigest()
     exp = expiry_from_url(url)
     if exp is not None and exp <= int(time.time()):
         state.pop(key, None); return "expired"
-    result = probe(url)
+    result = known_result if known_result is not None else probe(url)
     if result == "ok":
         state.pop(key, None); return "keep"
     if result == "dead":
@@ -215,17 +215,38 @@ def check_source_catalog(state):
     # A source-fetch failure never replaces the last known good online catalog.
     source_rows = build_source_catalog()
     previous = IPTV_PATH.read_text(encoding="utf-8", errors="replace") if IPTV_PATH.exists() else ""
+    # Probe independent streams concurrently; apply failure counters serially.
+    from concurrent.futures import ThreadPoolExecutor
+    now = int(time.time())
+    urls = [url for _, url, _ in source_rows]
+    results = {}
+    with ThreadPoolExecutor(max_workers=24) as pool:
+        futures = {}
+        for url in urls:
+            exp = expiry_from_url(url)
+            if exp is None or exp > now:
+                futures[url] = pool.submit(probe, url)
+        for url, future in futures.items():
+            try:
+                results[url] = future.result()
+            except Exception:
+                results[url] = "unknown"
     output = ["#EXTM3U"]
     kept, removed, changed = [], [], False
     for meta, url, title in source_rows:
-        result = check(url, state)
+        exp = expiry_from_url(url)
+        if exp is not None and exp <= now:
+            state.pop(hashlib.sha256(url.encode()).hexdigest(), None)
+            result = "expired"
+        else:
+            result = check(url, state, results.get(url, "unknown"))
         if result in ("expired", "dead"):
             removed.append(title); changed = True
             continue
         output.extend(meta)
         output.append(url)
         kept.append(url)
-    content = "\n".join(output) + "\n"
+    content = "\\n".join(output) + "\\n"
     if content != previous:
         IPTV_PATH.write_text(content, encoding="utf-8")
         changed = True
