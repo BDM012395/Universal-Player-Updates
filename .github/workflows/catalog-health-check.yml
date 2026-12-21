@@ -2,6 +2,13 @@ name: Shared Catalog Link Health Checker
 
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/check_catalog_links.py"
+      - "sports.json"
+      - "extra-iptv.m3u"
+      - ".link-health-state.json"
   schedule:
     - cron: "17 */6 * * *"
 
