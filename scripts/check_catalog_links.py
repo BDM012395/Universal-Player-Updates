@@ -21,7 +21,7 @@ def load_json(path, default):
 def expiry_from_url(url):
     # Handles signed URL forms such as ?hdntl=exp=...~hmac=... and ?expires=...
     decoded = urllib.parse.unquote(url)
-    candidates = re.findall(r'(?:^|[?&~])(?:exp|expires|expiry|expiration)=(\d{9,13})(?=$|[&~])', decoded, re.I)
+    candidates = re.findall(r'(?:^|[?&~=])(?:exp|expires|expiry|expiration)=(\d{9,13})(?=$|[&~])', decoded, re.I)
     for raw in candidates:
         value = int(raw)
         if value > 100_000_000_000:
