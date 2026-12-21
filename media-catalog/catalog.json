@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": 1,
+  "updatedAt": "2026-12-21",
+  "categories": [
+    { "id": "movies", "title": "Movies", "items": [] },
+    { "id": "videos", "title": "Videos", "items": [] },
+    { "id": "series", "title": "Series", "items": [] }
+  ]
+}
