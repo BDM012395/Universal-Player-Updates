@@ -6,6 +6,11 @@
       "title": "ILT20 S5 - Match 1 (Hindi)",
       "url": "https://falconstream.zee5.com/cmaf/live/2109038/ILT20S5-M01-201226_HIN/master.m3u8?hdntl=exp=1797863055~acl=%2f*~id=0-1-6z51111264_DF060DB4-0033-4A5F-A1B0-A060E2AF87F3~data=hdntl,2109038,ILT20S5-M01-201226,HIN,c66c0e6615ffb1b973153ca07d99ed1e97d2b61ec9c0e0e8abf4a81e0e13f957~hmac=9212682db5ec37165af85ab3d4d103e48dab87d179ae3ef3a95df30f1cc3a50d",
       "category": "Live Sports"
+    },
+    {
+      "title": "PTV Sports",
+      "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "category": "Live Sports"
     }
   ]
 }
