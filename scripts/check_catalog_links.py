@@ -250,7 +250,7 @@ def check_source_catalog(state):
         output.extend(meta)
         output.append(url)
         kept.append(url)
-    content = "\\n".join(output) + "\\n"
+    content = "\n".join(output) + "\n"
     if content != previous:
         IPTV_PATH.write_text(content, encoding="utf-8")
         changed = True
