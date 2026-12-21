@@ -30,26 +30,55 @@ def expiry_from_url(url):
             return value
     return None
 
-def probe(url):
+def request_bytes(url, range_header=None):
     headers = {"User-Agent": UA, "Accept": "*/*"}
-    for method in ("HEAD", "GET"):
-        req_headers = dict(headers)
-        if method == "GET":
-            req_headers["Range"] = "bytes=0-0"
-        req = urllib.request.Request(url, headers=req_headers, method=method)
-        try:
-            with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
-                code = response.getcode()
-                return "ok" if 200 <= code < 400 else ("dead" if code in (401,403,404,410) else "unknown")
-        except urllib.error.HTTPError as exc:
-            if method == "HEAD" and exc.code in (405, 501):
-                continue
-            if exc.code in (401, 403, 404, 410):
+    if range_header:
+        headers["Range"] = range_header
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=TIMEOUT) as response:
+        code = response.getcode()
+        if not 200 <= code < 400:
+            raise urllib.error.HTTPError(url, code, "Bad HTTP status", response.headers, None)
+        return response.read(1024 * 1024), response.geturl()
+
+def hls_probe(url):
+    """Validate HLS syntax and at least one child playlist/media segment."""
+    try:
+        body, final_url = request_bytes(url)
+        text = body.decode("utf-8-sig", errors="replace")
+        if "#EXTM3U" not in text[:4096]:
+            return "dead"
+        lines = [line.strip() for line in text.splitlines() if line.strip()]
+        variants = [lines[i + 1] for i, line in enumerate(lines[:-1])
+                    if line.startswith("#EXT-X-STREAM-INF") and not lines[i + 1].startswith("#")]
+        if variants:
+            child_url = urllib.parse.urljoin(final_url, variants[0])
+            child_body, final_url = request_bytes(child_url)
+            child_text = child_body.decode("utf-8-sig", errors="replace")
+            if "#EXTM3U" not in child_text[:4096]:
                 return "dead"
+            lines = [line.strip() for line in child_text.splitlines() if line.strip()]
+        segments = [line for line in lines if not line.startswith("#")]
+        if not segments:
             return "unknown"
-        except Exception:
-            return "unknown"
-    return "unknown"
+        segment_url = urllib.parse.urljoin(final_url, segments[0])
+        request_bytes(segment_url, "bytes=0-0")
+        return "ok"
+    except urllib.error.HTTPError as exc:
+        return "dead" if exc.code in (401, 403, 404, 410) else "unknown"
+    except Exception:
+        return "unknown"
+
+def probe(url):
+    if ".m3u8" in urllib.parse.urlparse(url).path.lower():
+        return hls_probe(url)
+    try:
+        request_bytes(url, "bytes=0-0")
+        return "ok"
+    except urllib.error.HTTPError as exc:
+        return "dead" if exc.code in (401, 403, 404, 410) else "unknown"
+    except Exception:
+        return "unknown"
 
 def check(url, state):
     exp = expiry_from_url(url)
@@ -67,6 +96,7 @@ def check(url, state):
             state.pop(key, None)
             return "dead"
         state[key] = count
+        print(f"UNHEALTHY CHECK {count}/{MAX_FAILURES}: {url}")
     return "keep"
 
 def main():
