@@ -1,10 +1,20 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-22",
   "items": [
     {
       "title": "PTV Sports",
       "url": "https://live.msnetworks.net/ptv-sports/master.m3u8",
+      "category": "Live Sports"
+    },
+    {
+      "title": "Ten Sports",
+      "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+      "category": "Live Sports"
+    },
+    {
+      "title": "Sandbrix Sports",
+      "url": "https://amssandbrix.sandbrix.live/sandbrix/streams/BPWA36ltljjzj8gs783428367599.m3u8",
       "category": "Live Sports"
     }
   ]
