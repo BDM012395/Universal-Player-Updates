@@ -1,23 +1,27 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 2,
-  "updatedAt": "2026-12-22",
+  "catalogVersion": 3,
+  "updatedAt": "2026-12-23",
   "categories": [
     {
       "id": "movies",
       "title": "Movies",
+      "enabled": true,
+      "sortOrder": 0,
       "items": []
     },
     {
       "id": "videos",
-      "title": "Videos",
+      "title": "Live TV & Sports",
+      "enabled": true,
+      "sortOrder": 1,
       "items": [
         {
           "id": "a-sports-live",
           "title": "A-Sports",
           "url": "https://live.msnetworks.net/a-sports/master.m3u8",
           "uri": "https://live.msnetworks.net/a-sports/master.m3u8",
-          "category": "Videos",
+          "category": "Live TV & Sports",
           "type": "live",
           "playlist": false
         }
@@ -26,6 +30,8 @@
     {
       "id": "series",
       "title": "Series",
+      "enabled": true,
+      "sortOrder": 2,
       "items": []
     }
   ]
