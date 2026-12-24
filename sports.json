@@ -1,6 +1,6 @@
 {
-  "version": 1,
-  "updatedAt": "2026-12-23",
+  "version": 2,
+  "updatedAt": "2026-12-24",
   "items": [
     {
       "title": "PTV Sports",
@@ -10,6 +10,11 @@
     {
       "title": "Ten Sports",
       "url": "https://live.msnetworks.net/ten-sports/master.m3u8",
+      "category": "Live Sports"
+    },
+    {
+      "title": "Live Sports DASH (test)",
+      "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
       "category": "Live Sports"
     }
   ]
