@@ -1,7 +1,7 @@
 {
-  "version": "1.10.91",
-  "versionCode": 131,
-  "apkUrl": "https://github.com/BDM012395/unique-player/releases/download/cloudstream-v1.10.91/UNIQUE-PLAYER-CLOUDSTREAM-1.10.91.apk",
-  "sha256": "03238bcd256544e56c72d5db9a00a0ecced6f642196fff52cdae21b07af15b70",
-  "releaseNotes": "UNIQUE PLAYER CloudStream 1.10.91: provider search परिणामों के एकत्रीकरण और खोज स्थिति संदेशों में सुधार।"
+  "version": "1.10.92",
+  "versionCode": 132,
+  "apkUrl": "https://github.com/BDM012395/unique-player/releases/download/cloudstream-v1.10.92/UNIQUE-PLAYER-CLOUDSTREAM-1.10.92.apk",
+  "sha256": "e6c354df930562853c409a11b265e7d8ae42e6556221233ed58f7bb70fa718dc",
+  "releaseNotes": "UNIQUE PLAYER CloudStream 1.10.92: खोज अब सभी सक्षम प्रोवाइडरों पर चलती है और प्रोवाइडर-वार परिणाम दिखाने वाला दृश्य हमेशा सक्रिय रहता है।"
 }
