@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "versionCode": 1,
-  "apkUrl": "https://github.com/BDM012395/Universal-Player-Updates/releases/download/advanced-v1.0.0/Universal-Player-Advanced.apk",
-  "releaseNotes": "Initial Universal Player Advanced release. This is a separate app and update stream from the original Universal Player."
+  "version": "1.10.85",
+  "versionCode": 125,
+  "apkUrl": "https://github.com/BDM012395/unique-player/releases/download/cloudstream-v1.10.85/UNIQUE-PLAYER-CLOUDSTREAM-1.10.85.apk",
+  "releaseNotes": "Dedicated CloudStream update channel. Fixes CS3IPlayer ABI compatibility and updates the in-app version checker to use the Advanced manifest."
 }
