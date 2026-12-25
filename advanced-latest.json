@@ -1,6 +1,6 @@
 {
-  "version": "1.10.85",
-  "versionCode": 125,
-  "apkUrl": "https://github.com/BDM012395/unique-player/releases/download/cloudstream-v1.10.85/UNIQUE-PLAYER-CLOUDSTREAM-1.10.85.apk",
-  "releaseNotes": "Dedicated CloudStream update channel. Fixes CS3IPlayer ABI compatibility and updates the in-app version checker to use the Advanced manifest."
+  "version": "1.10.86",
+  "versionCode": 126,
+  "apkUrl": "https://github.com/BDM012395/unique-player/releases/download/cloudstream-v1.10.86/UNIQUE-PLAYER-CLOUDSTREAM-1.10.86.apk",
+  "releaseNotes": "New UNIQUE PLAYER logo; fixes CloudStream embedded playback routing and availability; dedicated Advanced update channel."
 }
