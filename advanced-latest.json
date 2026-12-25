@@ -1,6 +1,7 @@
 {
-  "version": "1.10.86",
-  "versionCode": 126,
-  "apkUrl": "https://github.com/BDM012395/unique-player/releases/download/cloudstream-v1.10.86/UNIQUE-PLAYER-CLOUDSTREAM-1.10.86.apk",
-  "releaseNotes": "New UNIQUE PLAYER logo; fixes CloudStream embedded playback routing and availability; dedicated Advanced update channel."
+  "version": "1.10.87",
+  "versionCode": 127,
+  "apkUrl": "https://github.com/BDM012395/unique-player/releases/download/cloudstream-v1.10.87/UNIQUE-PLAYER-CLOUDSTREAM-1.10.87.apk",
+  "sha256": "ad7385e109fbc9160b69c3aaa1ca3d997ca3c53480a3619c59dc7ebea2038842",
+  "releaseNotes": "UNIQUE PLAYER Advanced 1.10.87: updated CloudStream integration, embedded playback routing and official update-link validation."
 }
