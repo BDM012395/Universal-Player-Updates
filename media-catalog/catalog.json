@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 9,
+  "catalogVersion": 10,
   "updatedAt": "2026-12-26",
   "categories": [
     {
@@ -23,7 +23,8 @@
           "uri": "https://live.msnetworks.net/a-sports/master.m3u8",
           "category": "Live TV & Sports",
           "type": "live",
-          "playlist": false
+          "playlist": false,
+          "enabled": false
         },
         {
           "id": "admin-fe224d62-c63b-4723-9a42-020d74129fb4",
