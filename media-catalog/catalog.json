@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 10,
+  "catalogVersion": 11,
   "updatedAt": "2026-12-26",
   "categories": [
     {
@@ -24,7 +24,7 @@
           "category": "Live TV & Sports",
           "type": "live",
           "playlist": false,
-          "enabled": false
+          "enabled": true
         },
         {
           "id": "admin-fe224d62-c63b-4723-9a42-020d74129fb4",
