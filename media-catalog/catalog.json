@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 8,
+  "catalogVersion": 9,
   "updatedAt": "2026-12-26",
   "categories": [
     {
@@ -8,14 +8,7 @@
       "title": "Movies",
       "enabled": true,
       "sortOrder": 0,
-      "items": [
-        {
-          "id": "admin-ede33d52-fa81-433d-8648-936345f2c4cb",
-          "title": "cricket 🏏 Live2",
-          "enabled": true,
-          "playbackConfigId": "admin-ede33d52-fa81-433d-8648-936345f2c4cb"
-        }
-      ]
+      "items": []
     },
     {
       "id": "videos",
@@ -31,18 +24,6 @@
           "category": "Live TV & Sports",
           "type": "live",
           "playlist": false
-        },
-        {
-          "id": "admin-33932098-7fd6-4466-8c41-20cea820e6d2",
-          "title": "cricket 🏏 Live",
-          "enabled": true,
-          "playbackConfigId": "admin-33932098-7fd6-4466-8c41-20cea820e6d2"
-        },
-        {
-          "id": "admin-90da61aa-0670-4a71-92cb-d61661d992f8",
-          "title": "cricket 🏏 Live 3",
-          "enabled": true,
-          "playbackConfigId": "admin-90da61aa-0670-4a71-92cb-d61661d992f8"
         },
         {
           "id": "admin-fe224d62-c63b-4723-9a42-020d74129fb4",
