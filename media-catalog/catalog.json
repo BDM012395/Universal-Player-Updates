@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 3,
-  "updatedAt": "2026-12-23",
+  "catalogVersion": 4,
+  "updatedAt": "2026-12-26",
   "categories": [
     {
       "id": "movies",
@@ -24,6 +24,24 @@
           "category": "Live TV & Sports",
           "type": "live",
           "playlist": false
+        },
+        {
+          "id": "admin-33932098-7fd6-4466-8c41-20cea820e6d2",
+          "title": "cricket 🏏 Live",
+          "streamUrl": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "url": "https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ns4tpxmwt9/out/v1/1084d5c9a97a4c5b9f9554c88f486646/cenc.mpd",
+          "enabled": true,
+          "mimeType": "application/dash+xml",
+          "headers": {
+            "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:158.0) Gecko/20100101 Firefox/158.0"
+          },
+          "drm": {
+            "uuid": "e2719d58-a985-b3c9-781a-b030af78d30e",
+            "kid": "DkfJ8_xCUIiQR3o8CL2--g",
+            "kty": "oct",
+            "keyRequestParameters": {},
+            "licenseRequestHeaders": {}
+          }
         }
       ]
     },
