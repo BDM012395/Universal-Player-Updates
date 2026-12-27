@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 21,
+  "catalogVersion": 22,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -35,12 +35,6 @@
           "category": "Live TV & Sports",
           "type": "live",
           "playlist": false,
-          "enabled": true
-        },
-        {
-          "id": "admin-9e3cbef1-84aa-498c-bdad-d55ce91dd5eb",
-          "title": "ind vs sri",
-          "playbackConfigId": "admin-9e3cbef1-84aa-498c-bdad-d55ce91dd5eb",
           "enabled": true
         }
       ]
