@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 29,
+  "catalogVersion": 30,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -59,6 +59,12 @@
           "id": "admin-3f09ec5d-9c67-47e4-a5d7-2063de8e205f",
           "title": "Ten Sports",
           "playbackConfigId": "admin-3f09ec5d-9c67-47e4-a5d7-2063de8e205f",
+          "enabled": true
+        },
+        {
+          "id": "admin-0fa47e8c-e1ba-4da5-8ebb-a535cc0085f7",
+          "title": "Ptv-Sports",
+          "playbackConfigId": "admin-0fa47e8c-e1ba-4da5-8ebb-a535cc0085f7",
           "enabled": true
         }
       ]
