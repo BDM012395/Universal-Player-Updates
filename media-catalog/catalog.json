@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 25,
+  "catalogVersion": 26,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -41,6 +41,12 @@
           "category": "Live TV & Sports",
           "type": "live",
           "playlist": false,
+          "enabled": true
+        },
+        {
+          "id": "admin-5d062f2f-f1a3-4266-b62c-93fb6129a9f5",
+          "title": "india",
+          "playbackConfigId": "admin-5d062f2f-f1a3-4266-b62c-93fb6129a9f5",
           "enabled": true
         }
       ]
