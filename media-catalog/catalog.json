@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 27,
+  "catalogVersion": 28,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -23,12 +23,6 @@
           "id": "admin-afb8f257-8886-44b2-b8de-f1206798cca7",
           "title": "Ramayana: Rise of a Legend",
           "playbackConfigId": "admin-afb8f257-8886-44b2-b8de-f1206798cca7",
-          "enabled": true
-        },
-        {
-          "id": "admin-d32168a2-64a8-43c1-9bcc-708fd60812c9",
-          "title": "india cricket 🏏",
-          "playbackConfigId": "admin-d32168a2-64a8-43c1-9bcc-708fd60812c9",
           "enabled": true
         }
       ]
@@ -53,6 +47,12 @@
           "id": "admin-5d062f2f-f1a3-4266-b62c-93fb6129a9f5",
           "title": "india",
           "playbackConfigId": "admin-5d062f2f-f1a3-4266-b62c-93fb6129a9f5",
+          "enabled": true
+        },
+        {
+          "id": "admin-462bde89-9525-444f-9060-366febd83faf",
+          "title": "indian cricket 🏏",
+          "playbackConfigId": "admin-462bde89-9525-444f-9060-366febd83faf",
           "enabled": true
         }
       ]
