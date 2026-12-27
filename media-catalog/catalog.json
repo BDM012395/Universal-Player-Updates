@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 17,
+  "catalogVersion": 18,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -35,12 +35,6 @@
           "category": "Live TV & Sports",
           "type": "live",
           "playlist": false,
-          "enabled": true
-        },
-        {
-          "id": "admin-fe224d62-c63b-4723-9a42-020d74129fb4",
-          "title": "ram",
-          "playbackConfigId": "admin-fe224d62-c63b-4723-9a42-020d74129fb4",
           "enabled": true
         }
       ]
