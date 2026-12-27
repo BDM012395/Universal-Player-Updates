@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 16,
+  "catalogVersion": 17,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -9,12 +9,6 @@
       "enabled": true,
       "sortOrder": 0,
       "items": [
-        {
-          "id": "admin-ed4118b4-5ad8-4f7c-b10b-43a96633e9aa",
-          "title": "img.fcxmb.com",
-          "playbackConfigId": "admin-ed4118b4-5ad8-4f7c-b10b-43a96633e9aa",
-          "enabled": true
-        },
         {
           "id": "admin-9f0da16c-50cd-498f-bf35-265a32efd925",
           "title": "Ramayana: Part One",
