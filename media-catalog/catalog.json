@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 13,
+  "catalogVersion": 14,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -9,12 +9,6 @@
       "enabled": true,
       "sortOrder": 0,
       "items": [
-        {
-          "id": "admin-7c30c2ac-27a6-4117-b395-6d2720ad32a5",
-          "title": "ramayan",
-          "playbackConfigId": "admin-7c30c2ac-27a6-4117-b395-6d2720ad32a5",
-          "enabled": true
-        },
         {
           "id": "admin-ed4118b4-5ad8-4f7c-b10b-43a96633e9aa",
           "title": "img.fcxmb.com",
