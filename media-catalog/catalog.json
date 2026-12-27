@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 28,
+  "catalogVersion": 29,
   "updatedAt": "2026-12-27",
   "categories": [
     {
@@ -53,6 +53,12 @@
           "id": "admin-462bde89-9525-444f-9060-366febd83faf",
           "title": "indian cricket 🏏",
           "playbackConfigId": "admin-462bde89-9525-444f-9060-366febd83faf",
+          "enabled": true
+        },
+        {
+          "id": "admin-3f09ec5d-9c67-47e4-a5d7-2063de8e205f",
+          "title": "Ten Sports",
+          "playbackConfigId": "admin-3f09ec5d-9c67-47e4-a5d7-2063de8e205f",
           "enabled": true
         }
       ]
