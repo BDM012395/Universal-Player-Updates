@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 32,
+  "catalogVersion": 33,
   "updatedAt": "2026-12-29",
   "categories": [
     {
@@ -9,16 +9,6 @@
       "enabled": true,
       "sortOrder": 0,
       "items": [
-        {
-          "id": "admin-9f0da16c-50cd-498f-bf35-265a32efd925",
-          "title": "Ramayana: Part One",
-          "playbackConfigId": "admin-9f0da16c-50cd-498f-bf35-265a32efd925",
-          "enabled": true,
-          "posterUrl": "https://www.impawards.com/intl/india/2026/thumbs/imp_ramayana_part_one.jpg",
-          "description": "The epic Indian mythological story of Lord Rama, his exile, the abduction of Sita by Ravana, and the battle between good and evil.",
-          "year": "2026",
-          "genre": "Mythology, Adventure, Drama, Fantasy"
-        },
         {
           "id": "admin-afb8f257-8886-44b2-b8de-f1206798cca7",
           "title": "Ramayana: Rise of a Legend",
