@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 36,
+  "catalogVersion": 37,
   "updatedAt": "2026-12-29",
   "categories": [
     {
@@ -21,6 +21,13 @@
           "playbackConfigId": "admin-f6bb44b9-e61e-4294-b014-e2d0d3300727",
           "enabled": true,
           "posterUrl": "https://img1.fhxod.com/image/ca650717488d6c335e9a801227461a8deb52ec1e.jpg"
+        },
+        {
+          "id": "admin-b7a4565f-f4c7-48d2-afc8-e16210d233de",
+          "title": "King",
+          "playbackConfigId": "admin-b7a4565f-f4c7-48d2-afc8-e16210d233de",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/ca650717488d6c335e9a801227461a8deb52ec1e.jpg"
         }
       ]
     },
