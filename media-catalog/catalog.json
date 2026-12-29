@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 38,
+  "catalogVersion": 39,
   "updatedAt": "2026-12-29",
   "categories": [
     {
@@ -8,7 +8,15 @@
       "title": "Movies",
       "enabled": true,
       "sortOrder": 0,
-      "items": []
+      "items": [
+        {
+          "id": "admin-2f0853ab-c224-47f7-b658-70bc2c3c1100",
+          "title": "Ramayana: Rise of a Legend",
+          "playbackConfigId": "admin-2f0853ab-c224-47f7-b658-70bc2c3c1100",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/7de703a74154ec2bbbb54923eb77381e2ce6c27d.jpg"
+        }
+      ]
     },
     {
       "id": "videos",
