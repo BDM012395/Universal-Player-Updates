@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 39,
+  "catalogVersion": 40,
   "updatedAt": "2026-12-29",
   "categories": [
     {
@@ -15,6 +15,13 @@
           "playbackConfigId": "admin-2f0853ab-c224-47f7-b658-70bc2c3c1100",
           "enabled": true,
           "posterUrl": "https://img1.fodcyy.com/image/7de703a74154ec2bbbb54923eb77381e2ce6c27d.jpg"
+        },
+        {
+          "id": "admin-83fdb83c-3bb9-4e70-9f59-0adf64c96e4b",
+          "title": "King",
+          "playbackConfigId": "admin-83fdb83c-3bb9-4e70-9f59-0adf64c96e4b",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/ca650717488d6c335e9a801227461a8deb52ec1e.jpg"
         }
       ]
     },
