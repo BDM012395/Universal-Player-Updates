@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 43,
+  "catalogVersion": 44,
   "updatedAt": "2026-12-29",
   "categories": [
     {
@@ -51,6 +51,12 @@
           "id": "admin-462bde89-9525-444f-9060-366febd83faf",
           "title": "indian cricket 🏏",
           "playbackConfigId": "admin-462bde89-9525-444f-9060-366febd83faf",
+          "enabled": true
+        },
+        {
+          "id": "admin-86211cd3-ab7e-46e8-bc2e-4a603630d006",
+          "title": "willow aq",
+          "playbackConfigId": "admin-86211cd3-ab7e-46e8-bc2e-4a603630d006",
           "enabled": true
         }
       ]
