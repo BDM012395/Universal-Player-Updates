@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 34,
+  "catalogVersion": 35,
   "updatedAt": "2026-12-29",
   "categories": [
     {
@@ -14,19 +14,6 @@
           "title": "Ramayana: Rise of a Legend",
           "playbackConfigId": "admin-afb8f257-8886-44b2-b8de-f1206798cca7",
           "enabled": true
-        },
-        {
-          "id": "admin-05296ee3-d7bf-450a-921f-de5c5a0fe9d1",
-          "title": "King",
-          "playbackConfigId": "admin-05296ee3-d7bf-450a-921f-de5c5a0fe9d1",
-          "enabled": true
-        },
-        {
-          "id": "admin-0d131d52-1c30-4cd0-8150-f7b7bc25a1d2",
-          "title": "King",
-          "playbackConfigId": "admin-0d131d52-1c30-4cd0-8150-f7b7bc25a1d2",
-          "enabled": true,
-          "posterUrl": "https://img1.fhxod.com/image/ca650717488d6c335e9a801227461a8deb52ec1e.jpg"
         }
       ]
     },
