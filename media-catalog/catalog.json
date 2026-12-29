@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 45,
+  "catalogVersion": 46,
   "updatedAt": "2026-12-29",
   "categories": [
     {
@@ -66,7 +66,264 @@
       "title": "Series",
       "enabled": true,
       "sortOrder": 2,
-      "items": []
+      "items": [
+        {
+          "id": "admin-c5fa10a5-35b8-49bc-a01e-700c6c0d4718",
+          "title": "Rangbaaz · E1",
+          "playbackConfigId": "admin-c5fa10a5-35b8-49bc-a01e-700c6c0d4718",
+          "enabled": true,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "id": "admin-89cd6798-4d1f-4133-b94e-b56c6895c301",
+          "title": "Rangbaaz · E2",
+          "playbackConfigId": "admin-89cd6798-4d1f-4133-b94e-b56c6895c301",
+          "enabled": true,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "id": "admin-13f25896-a402-493c-b164-c068065c91fd",
+          "title": "Rangbaaz · E3",
+          "playbackConfigId": "admin-13f25896-a402-493c-b164-c068065c91fd",
+          "enabled": true,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "id": "admin-36ab7e47-a09e-4db0-857c-b8400af74314",
+          "title": "Rangbaaz · E4",
+          "playbackConfigId": "admin-36ab7e47-a09e-4db0-857c-b8400af74314",
+          "enabled": true,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "id": "admin-bc6f7b56-5dc2-457c-8fc8-843609a7a36c",
+          "title": "Rangbaaz · E5",
+          "playbackConfigId": "admin-bc6f7b56-5dc2-457c-8fc8-843609a7a36c",
+          "enabled": true,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "id": "admin-b1f62061-cd16-4920-bdb8-458f2745eeae",
+          "title": "Rangbaaz · E6",
+          "playbackConfigId": "admin-b1f62061-cd16-4920-bdb8-458f2745eeae",
+          "enabled": true,
+          "season": 1,
+          "episode": 6
+        },
+        {
+          "id": "admin-8bdebfb9-0ced-4749-ac05-18eb971b94e3",
+          "title": "Rangbaaz · E7",
+          "playbackConfigId": "admin-8bdebfb9-0ced-4749-ac05-18eb971b94e3",
+          "enabled": true,
+          "season": 1,
+          "episode": 7
+        },
+        {
+          "id": "admin-3d27f3a4-a74e-4928-8d24-e78291eb677e",
+          "title": "Rangbaaz · E8",
+          "playbackConfigId": "admin-3d27f3a4-a74e-4928-8d24-e78291eb677e",
+          "enabled": true,
+          "season": 1,
+          "episode": 8
+        },
+        {
+          "id": "admin-34ae3c22-1d76-42d5-8fab-b32f0edd4dc1",
+          "title": "Rangbaaz · E9",
+          "playbackConfigId": "admin-34ae3c22-1d76-42d5-8fab-b32f0edd4dc1",
+          "enabled": true,
+          "season": 1,
+          "episode": 9
+        },
+        {
+          "id": "admin-1a406939-d57c-4d03-a68b-e628c7b941ed",
+          "title": "Rangbaaz · E1",
+          "playbackConfigId": "admin-1a406939-d57c-4d03-a68b-e628c7b941ed",
+          "enabled": true,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "id": "admin-3e1de14a-df48-4eab-8e09-c2ffe4a3f13d",
+          "title": "Rangbaaz · E2",
+          "playbackConfigId": "admin-3e1de14a-df48-4eab-8e09-c2ffe4a3f13d",
+          "enabled": true,
+          "season": 2,
+          "episode": 2
+        },
+        {
+          "id": "admin-b993ffec-057a-4a19-841c-60090f8f05a0",
+          "title": "Rangbaaz · E3",
+          "playbackConfigId": "admin-b993ffec-057a-4a19-841c-60090f8f05a0",
+          "enabled": true,
+          "season": 2,
+          "episode": 3
+        },
+        {
+          "id": "admin-1770bb68-5ed0-424f-9bfe-e697fd6aac4b",
+          "title": "Rangbaaz · E4",
+          "playbackConfigId": "admin-1770bb68-5ed0-424f-9bfe-e697fd6aac4b",
+          "enabled": true,
+          "season": 2,
+          "episode": 4
+        },
+        {
+          "id": "admin-474644dc-b8d8-460f-82b0-549bb86b3af7",
+          "title": "Rangbaaz · E5",
+          "playbackConfigId": "admin-474644dc-b8d8-460f-82b0-549bb86b3af7",
+          "enabled": true,
+          "season": 2,
+          "episode": 5
+        },
+        {
+          "id": "admin-8e33b962-38ef-4aec-a43f-a7264b78ef90",
+          "title": "Rangbaaz · E6",
+          "playbackConfigId": "admin-8e33b962-38ef-4aec-a43f-a7264b78ef90",
+          "enabled": true,
+          "season": 2,
+          "episode": 6
+        },
+        {
+          "id": "admin-06feb6c3-e937-4c96-87cf-95461d9f00a5",
+          "title": "Rangbaaz · E7",
+          "playbackConfigId": "admin-06feb6c3-e937-4c96-87cf-95461d9f00a5",
+          "enabled": true,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "id": "admin-608b5ea7-4deb-4d16-a1d7-2557912883ce",
+          "title": "Rangbaaz · E8",
+          "playbackConfigId": "admin-608b5ea7-4deb-4d16-a1d7-2557912883ce",
+          "enabled": true,
+          "season": 2,
+          "episode": 8
+        },
+        {
+          "id": "admin-1a846a11-a6bb-478d-96e2-b5d601bcf201",
+          "title": "Rangbaaz · E9",
+          "playbackConfigId": "admin-1a846a11-a6bb-478d-96e2-b5d601bcf201",
+          "enabled": true,
+          "season": 2,
+          "episode": 9
+        },
+        {
+          "id": "admin-425559c1-6cde-42f7-96a4-ad79faeeaa44",
+          "title": "Rangbaaz · Episode 1",
+          "playbackConfigId": "admin-425559c1-6cde-42f7-96a4-ad79faeeaa44",
+          "enabled": true,
+          "season": 3,
+          "episode": 1
+        },
+        {
+          "id": "admin-b936a9f6-3d1f-4053-b86d-b63186c92bca",
+          "title": "Rangbaaz · Episode 2",
+          "playbackConfigId": "admin-b936a9f6-3d1f-4053-b86d-b63186c92bca",
+          "enabled": true,
+          "season": 3,
+          "episode": 2
+        },
+        {
+          "id": "admin-74693685-d94b-4fab-b9ed-197fe066699e",
+          "title": "Rangbaaz · Episode 3",
+          "playbackConfigId": "admin-74693685-d94b-4fab-b9ed-197fe066699e",
+          "enabled": true,
+          "season": 3,
+          "episode": 3
+        },
+        {
+          "id": "admin-6c9e836d-d7a8-42b1-a10a-22e8871a265d",
+          "title": "Rangbaaz · Episode 4",
+          "playbackConfigId": "admin-6c9e836d-d7a8-42b1-a10a-22e8871a265d",
+          "enabled": true,
+          "season": 3,
+          "episode": 4
+        },
+        {
+          "id": "admin-1c8dfefc-48bc-4746-94f9-0a9589d8e702",
+          "title": "Rangbaaz · Episode 5",
+          "playbackConfigId": "admin-1c8dfefc-48bc-4746-94f9-0a9589d8e702",
+          "enabled": true,
+          "season": 3,
+          "episode": 5
+        },
+        {
+          "id": "admin-b0cc6b9a-caad-4134-a9f7-1da7b6338e5c",
+          "title": "Rangbaaz · Episode 6",
+          "playbackConfigId": "admin-b0cc6b9a-caad-4134-a9f7-1da7b6338e5c",
+          "enabled": true,
+          "season": 3,
+          "episode": 6
+        },
+        {
+          "id": "admin-e630475a-8484-45cc-a3c9-5e3d411a9d5b",
+          "title": "Rangbaaz · Episode 1",
+          "playbackConfigId": "admin-e630475a-8484-45cc-a3c9-5e3d411a9d5b",
+          "enabled": true,
+          "season": 4,
+          "episode": 1
+        },
+        {
+          "id": "admin-63489c0e-41f4-4196-b9cb-e9afaa4ee8d4",
+          "title": "Rangbaaz · Episode 2",
+          "playbackConfigId": "admin-63489c0e-41f4-4196-b9cb-e9afaa4ee8d4",
+          "enabled": true,
+          "season": 4,
+          "episode": 2
+        },
+        {
+          "id": "admin-e1f9abc2-ff3c-4a39-b8d3-9f9aca3e8839",
+          "title": "Rangbaaz · Episode 3",
+          "playbackConfigId": "admin-e1f9abc2-ff3c-4a39-b8d3-9f9aca3e8839",
+          "enabled": true,
+          "season": 4,
+          "episode": 3
+        },
+        {
+          "id": "admin-85d87770-a72d-4a6e-b377-b5cebe7219cd",
+          "title": "Rangbaaz · Episode 4",
+          "playbackConfigId": "admin-85d87770-a72d-4a6e-b377-b5cebe7219cd",
+          "enabled": true,
+          "season": 4,
+          "episode": 4
+        },
+        {
+          "id": "admin-d3eeb722-fb51-4050-8a42-cb8ec154a34b",
+          "title": "Rangbaaz · Episode 5",
+          "playbackConfigId": "admin-d3eeb722-fb51-4050-8a42-cb8ec154a34b",
+          "enabled": true,
+          "season": 4,
+          "episode": 5
+        },
+        {
+          "id": "admin-d92f5c9c-3ed1-4784-b6aa-09bea3014c02",
+          "title": "Rangbaaz · Episode 6",
+          "playbackConfigId": "admin-d92f5c9c-3ed1-4784-b6aa-09bea3014c02",
+          "enabled": true,
+          "season": 4,
+          "episode": 6
+        },
+        {
+          "id": "admin-0242e759-70aa-4b83-9691-a9c5ef5e3a14",
+          "title": "Rangbaaz · Episode 7",
+          "playbackConfigId": "admin-0242e759-70aa-4b83-9691-a9c5ef5e3a14",
+          "enabled": true,
+          "season": 4,
+          "episode": 7
+        },
+        {
+          "id": "admin-92235de0-c0f8-4431-b936-8a54ace1797b",
+          "title": "Rangbaaz · Episode 8",
+          "playbackConfigId": "admin-92235de0-c0f8-4431-b936-8a54ace1797b",
+          "enabled": true,
+          "season": 4,
+          "episode": 8
+        }
+      ]
     }
   ]
 }
