@@ -1,5 +1,5 @@
 {
-  "version": 3,
+  "version": 4,
   "updatedAt": "2026-12-24",
   "items": [
     {
@@ -15,11 +15,6 @@
     {
       "title": "Live Sports DASH (test)",
       "url": "https:\/\/otte.cache.aiv-cdn.net\/iad-nitro\/live\/clients\/dash\/enc\/ns4tpxmwt9\/out\/v1\/1084d5c9a97a4c5b9f9554c88f486646\/cenc.mpd",
-      "category": "Live Sports"
-    },
-    {
-      "title": "TEMP TEST - DELETE AFTER VERIFY",
-      "url": "https:\/\/example.com\/test.m3u8",
       "category": "Live Sports"
     }
   ]
