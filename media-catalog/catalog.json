@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 55,
+  "catalogVersion": 56,
   "updatedAt": "2026-12-30",
   "categories": [
     {
@@ -402,18 +402,6 @@
           "id": "admin-5d062f2f-f1a3-4266-b62c-93fb6129a9f5",
           "title": "india",
           "playbackConfigId": "admin-5d062f2f-f1a3-4266-b62c-93fb6129a9f5",
-          "enabled": true
-        },
-        {
-          "id": "admin-462bde89-9525-444f-9060-366febd83faf",
-          "title": "indian cricket 🏏",
-          "playbackConfigId": "admin-462bde89-9525-444f-9060-366febd83faf",
-          "enabled": true
-        },
-        {
-          "id": "admin-86211cd3-ab7e-46e8-bc2e-4a603630d006",
-          "title": "willow aq",
-          "playbackConfigId": "admin-86211cd3-ab7e-46e8-bc2e-4a603630d006",
           "enabled": true
         }
       ]
