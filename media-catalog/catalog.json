@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 53,
+  "catalogVersion": 54,
   "updatedAt": "2026-12-30",
   "categories": [
     {
@@ -22,6 +22,363 @@
           "playbackConfigId": "admin-83fdb83c-3bb9-4e70-9f59-0adf64c96e4b",
           "enabled": true,
           "posterUrl": "https://img1.fodcyy.com/image/ca650717488d6c335e9a801227461a8deb52ec1e.jpg"
+        },
+        {
+          "id": "admin-97249721-6431-4405-af83-b933b22cdba0",
+          "title": "Aakasam Lo Oka Tara",
+          "playbackConfigId": "admin-97249721-6431-4405-af83-b933b22cdba0",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/ed38527a51249a31de56f3287967af9e1407c151.jpg"
+        },
+        {
+          "id": "admin-df607e38-baf9-4ecd-8d0a-2808c2cab201",
+          "title": "Chor Nikal Ke Bhaga 2",
+          "playbackConfigId": "admin-df607e38-baf9-4ecd-8d0a-2808c2cab201",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/c4d12dbe88c73df5c0f6d827154ab0b8c819dc6f.jpg"
+        },
+        {
+          "id": "admin-b7fcbe50-fe23-4793-9c3d-f422daaa36b4",
+          "title": "Eetha",
+          "playbackConfigId": "admin-b7fcbe50-fe23-4793-9c3d-f422daaa36b4",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/749a9a2827e180be392e291fc4ea52c856e80734.jpg"
+        },
+        {
+          "id": "admin-d02ea20b-7c5a-4da0-ad31-c01830b8ccdb",
+          "title": "Prahaar - The Ujjwal Nikam Story",
+          "playbackConfigId": "admin-d02ea20b-7c5a-4da0-ad31-c01830b8ccdb",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/1230363b6918cd7cd33831da7c6df3f66846460d.jpg"
+        },
+        {
+          "id": "admin-eed1a45d-7e04-4fbf-902c-452a32c21abf",
+          "title": "Maatrubhumi",
+          "playbackConfigId": "admin-eed1a45d-7e04-4fbf-902c-452a32c21abf",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/9164ca8191128ec411065fdbe536b9877a3e9cf3.jpg"
+        },
+        {
+          "id": "admin-d54cb8cf-a9ab-42ba-9885-993bc67d8861",
+          "title": "Nayi Naveli",
+          "playbackConfigId": "admin-d54cb8cf-a9ab-42ba-9885-993bc67d8861",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/38847c50-38f9-4f02-a522-2362fce44685.jpeg"
+        },
+        {
+          "id": "admin-be88ef52-071c-4d03-b83d-5c7655d68b2e",
+          "title": "Scene",
+          "playbackConfigId": "admin-be88ef52-071c-4d03-b83d-5c7655d68b2e",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/256a4581f5f5940b6bff67fc6bcf18b0d8f23808.jpg"
+        },
+        {
+          "id": "admin-4922480f-cdc1-437b-b398-6ecb604810af",
+          "title": "Mookuthi Amman 2",
+          "playbackConfigId": "admin-4922480f-cdc1-437b-b398-6ecb604810af",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/6b050172-18ba-430c-aefb-25e027d79a3d.jpeg"
+        },
+        {
+          "id": "admin-9b5bbcea-7803-4ed6-8833-d9634c7ce830",
+          "title": "Cocktail 2",
+          "playbackConfigId": "admin-9b5bbcea-7803-4ed6-8833-d9634c7ce830",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/1b50e7d7cdd1b06eb410aa1572b2ca5886eb4aba.jpg"
+        },
+        {
+          "id": "admin-326c4bca-329f-4e91-b875-3a9499bc2020",
+          "title": "Welcome to the Jungle",
+          "playbackConfigId": "admin-326c4bca-329f-4e91-b875-3a9499bc2020",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/6d26c6b8-590e-4bc7-b8ac-39f994353e82.jpg"
+        },
+        {
+          "id": "admin-ddb5f002-7a74-405c-9fd7-34caccb08b7c",
+          "title": "Alpha",
+          "playbackConfigId": "admin-ddb5f002-7a74-405c-9fd7-34caccb08b7c",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/1016526e-f334-4b96-a447-b5736dfb9ff7.jpg"
+        },
+        {
+          "id": "admin-3fbbbb22-f3ae-4161-974d-5bf9f3c0ec06",
+          "title": "Peddi",
+          "playbackConfigId": "admin-3fbbbb22-f3ae-4161-974d-5bf9f3c0ec06",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/1945df8e-6e56-493e-94e9-4ebe84fedc49.jpeg"
+        },
+        {
+          "id": "admin-d2b30eea-46d2-4113-ba57-18095e796966",
+          "title": "Ikka",
+          "playbackConfigId": "admin-d2b30eea-46d2-4113-ba57-18095e796966",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/84a75d849f1e4d7982cc46fe75bb8d4fcce2fd00.jpg"
+        },
+        {
+          "id": "admin-c5e91e44-7667-4413-94c4-cc7197d236a7",
+          "title": "Jana Nayagan",
+          "playbackConfigId": "admin-c5e91e44-7667-4413-94c4-cc7197d236a7",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/bb1d0ffb-db5b-4aec-bfa7-1bd37889cdd9.jpeg"
+        },
+        {
+          "id": "admin-186fcaac-d9a7-424c-97c5-1d346e20a1b9",
+          "title": "Hanuman Ansh",
+          "playbackConfigId": "admin-186fcaac-d9a7-424c-97c5-1d346e20a1b9",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/d230627d9359b65f60698123194d14a799e98a37.jpg"
+        },
+        {
+          "id": "admin-8098f8a9-0156-48b0-966f-f79fdfe249a8",
+          "title": "Toxic",
+          "playbackConfigId": "admin-8098f8a9-0156-48b0-966f-f79fdfe249a8",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/e06d4d63de7ffa34ac2bb18d804abdde41f77f13.jpg"
+        },
+        {
+          "id": "admin-bf94120c-de69-4f1f-b2fe-f9c3d3948c0e",
+          "title": "Mirzapur: The Movie",
+          "playbackConfigId": "admin-bf94120c-de69-4f1f-b2fe-f9c3d3948c0e",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/9d0a9687-4791-48a4-9d5a-a31fa3361d93.jpeg"
+        },
+        {
+          "id": "admin-ddb6b78a-64a6-4d57-8db9-3d9a9e61e45c",
+          "title": "Vibe",
+          "playbackConfigId": "admin-ddb6b78a-64a6-4d57-8db9-3d9a9e61e45c",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/0d1018df63125b9a2247148425dc91aad6e2576d.jpg"
+        },
+        {
+          "id": "admin-c30289df-c6a3-4fc9-b728-1c24fafaad6e",
+          "title": "Jailer 2",
+          "playbackConfigId": "admin-c30289df-c6a3-4fc9-b728-1c24fafaad6e",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/d49c6ef4-5dfa-4fb0-9748-522cfee9a3d0.jpg"
+        },
+        {
+          "id": "admin-7dc9257e-21bd-4502-8d80-f1021bb3a845",
+          "title": "Ranabaali",
+          "playbackConfigId": "admin-7dc9257e-21bd-4502-8d80-f1021bb3a845",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/502baf8ad0db2f8101d51939bff2dbe5651c57a2.jpg"
+        },
+        {
+          "id": "admin-22fa0d9e-2e9c-4cb7-b902-2532a6b10bb4",
+          "title": "418",
+          "playbackConfigId": "admin-22fa0d9e-2e9c-4cb7-b902-2532a6b10bb4",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/420d0a08-d74f-4d83-bcd8-f48b9a7b2b9e.jpeg"
+        },
+        {
+          "id": "admin-d7243ac7-f839-486e-82f3-e35f227c1f4d",
+          "title": "Immortal",
+          "playbackConfigId": "admin-d7243ac7-f839-486e-82f3-e35f227c1f4d",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/f2ea279b9a4f5460d9d4ae5faf6b8097b5848b0b.jpg"
+        },
+        {
+          "id": "admin-f10a6ff3-a435-4ea4-8cf7-64e4eab4f80b",
+          "title": "I'm Game",
+          "playbackConfigId": "admin-f10a6ff3-a435-4ea4-8cf7-64e4eab4f80b",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/cd8a43219440b31f52ec417da512117d40c6b771.jpg"
+        },
+        {
+          "id": "admin-51044c80-c364-4e93-af51-94578ff6103f",
+          "title": "Premada Oorali",
+          "playbackConfigId": "admin-51044c80-c364-4e93-af51-94578ff6103f",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/d33bc45c178fabecfa82d12733cdabbe97b5b3bf.jpg"
+        },
+        {
+          "id": "admin-e8cbd16a-743d-4736-9f60-5930608dc268",
+          "title": "#Cult",
+          "playbackConfigId": "admin-e8cbd16a-743d-4736-9f60-5930608dc268",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/b88677e0f2f4af11e588e5c45d59346e2c7abb26.jpg"
+        },
+        {
+          "id": "admin-fe233875-803a-48bd-9bcd-27da8f7fbe2e",
+          "title": "O.M Operation Mole (Udhiram: The Blood Wood)",
+          "playbackConfigId": "admin-fe233875-803a-48bd-9bcd-27da8f7fbe2e",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/9d3f3d9b-8637-422b-952e-4a22d90e2558.jpeg"
+        },
+        {
+          "id": "admin-c8188997-dbc4-4be8-b901-2341e114caad",
+          "title": "Gunmaaster G9",
+          "playbackConfigId": "admin-c8188997-dbc4-4be8-b901-2341e114caad",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/269655224211bf78a51dddcdb6cb1e4e40510f26.jpg"
+        },
+        {
+          "id": "admin-526af722-08bf-46ff-ac43-0ecd3763f20b",
+          "title": "Ādarsha Kutumbam House No: 47 - AK47",
+          "playbackConfigId": "admin-526af722-08bf-46ff-ac43-0ecd3763f20b",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/a7654c63a62778c741b347a6792a74c596913ce5.jpg"
+        },
+        {
+          "id": "admin-d12dc3fc-815a-4cf8-8960-e57613b0ba5b",
+          "title": "Dhamaal 4",
+          "playbackConfigId": "admin-d12dc3fc-815a-4cf8-8960-e57613b0ba5b",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/d6d1ce7053b6aa3f7a3980f0da11b074de48aac1.jpg"
+        },
+        {
+          "id": "admin-1829bb43-ce16-4574-afb2-86a41451e3a0",
+          "title": "Nagabandham - The Secret Treasure",
+          "playbackConfigId": "admin-1829bb43-ce16-4574-afb2-86a41451e3a0",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/c3a8398f-0ea0-4deb-8875-8a89c39218c4.jpeg"
+        },
+        {
+          "id": "admin-5bbc85b6-b552-47e5-851d-6d5a3e5831e4",
+          "title": "Hai Jawani Toh Ishq Hona Hai",
+          "playbackConfigId": "admin-5bbc85b6-b552-47e5-851d-6d5a3e5831e4",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/ad219693-89bd-42b6-bed2-cc913e00e5ed.jpg"
+        },
+        {
+          "id": "admin-9d563252-92e8-424e-8401-85d71c1c1aef",
+          "title": "Gatta Kusthi 2",
+          "playbackConfigId": "admin-9d563252-92e8-424e-8401-85d71c1c1aef",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/1ec15dc6-f1bb-4725-b18d-5a2845c042c8.jpeg"
+        },
+        {
+          "id": "admin-a69c1129-d371-47cb-ac2d-efa02869d990",
+          "title": "Idhayam Murali",
+          "playbackConfigId": "admin-a69c1129-d371-47cb-ac2d-efa02869d990",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/213d31af1e28e7ca51259c3dbf029cffd20f731a.jpg"
+        },
+        {
+          "id": "admin-718d4498-2b55-4fcd-a741-d481ce6360c3",
+          "title": "DC",
+          "playbackConfigId": "admin-718d4498-2b55-4fcd-a741-d481ce6360c3",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/f4e98bc3-1e39-4262-9d70-e0fa3b6b0897.jpg"
+        },
+        {
+          "id": "admin-85f68835-a374-4e01-872b-c90bec4a45a6",
+          "title": "Awarapan 2",
+          "playbackConfigId": "admin-85f68835-a374-4e01-872b-c90bec4a45a6",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/55b23358-6333-4690-815c-77ec10015cbc.jpeg"
+        },
+        {
+          "id": "admin-2fb7d9e2-d4fd-42c3-aecc-6a43e509de1d",
+          "title": "Vishwanath & Sons",
+          "playbackConfigId": "admin-2fb7d9e2-d4fd-42c3-aecc-6a43e509de1d",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/c95098af239e51d39eb562c35cc3bdde8096771f.jpg"
+        },
+        {
+          "id": "admin-1a97c9a3-b985-42f1-889b-2d16c6becc97",
+          "title": "Batwara 1947",
+          "playbackConfigId": "admin-1a97c9a3-b985-42f1-889b-2d16c6becc97",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/72139db5403ced15242af8a686ea815eabba8d3e.jpg"
+        },
+        {
+          "id": "admin-d7ba82fe-f4d8-4bca-93db-b1c264b2d33c",
+          "title": "Chennai Love Story",
+          "playbackConfigId": "admin-d7ba82fe-f4d8-4bca-93db-b1c264b2d33c",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/94ce0126278db60c181bdb46425ba9a6ddd6f6de.jpg"
+        },
+        {
+          "id": "admin-f2622207-9183-43d4-942c-d576d3ee6108",
+          "title": "Newton's 3rd Law",
+          "playbackConfigId": "admin-f2622207-9183-43d4-942c-d576d3ee6108",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/e16d0379be1c51c5a5b8ceb7cb940a05b67c6c48.jpg"
+        },
+        {
+          "id": "admin-865c6db3-4c77-4379-96dd-600abbdef77e",
+          "title": "Gandhari",
+          "playbackConfigId": "admin-865c6db3-4c77-4379-96dd-600abbdef77e",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/d85eeb2a7dfb8c5204d2798a9ebf65e0766ffd55.jpg"
+        },
+        {
+          "id": "admin-b80aa5a0-6cb8-4c3e-bf00-9478d4a1ed69",
+          "title": "Korean Kanakaraju",
+          "playbackConfigId": "admin-b80aa5a0-6cb8-4c3e-bf00-9478d4a1ed69",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/75ebecc26440ba90401208a544115e04a99d4e27.jpg"
+        },
+        {
+          "id": "admin-fc392659-eb65-4c4f-b2ad-0dd5af3b2a9b",
+          "title": "Lust Stories 3",
+          "playbackConfigId": "admin-fc392659-eb65-4c4f-b2ad-0dd5af3b2a9b",
+          "enabled": true,
+          "posterUrl": "https://img1.bhcxy.com/image/af60319bde99657b753bddbc5d7742d80edf78ef.jpg"
+        },
+        {
+          "id": "admin-0e56ba84-05c1-49bd-a1f6-705d4268141e",
+          "title": "Modha Rathri",
+          "playbackConfigId": "admin-0e56ba84-05c1-49bd-a1f6-705d4268141e",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/1ee9c6f51623b834f2ce964ee41878dc0f71c7f1.jpg"
+        },
+        {
+          "id": "admin-7edfd2f5-2168-424f-aedc-352374a57519",
+          "title": "Irumudi",
+          "playbackConfigId": "admin-7edfd2f5-2168-424f-aedc-352374a57519",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/620fe53d179dfe41eed8e81032bdc77c371eeb5c.jpg"
+        },
+        {
+          "id": "admin-5640d136-4169-409a-bbe3-9d4e98a4623a",
+          "title": "The Paradise",
+          "playbackConfigId": "admin-5640d136-4169-409a-bbe3-9d4e98a4623a",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/536310495c79202b3569bf78f689e9403c4226f3.jpg"
+        },
+        {
+          "id": "admin-600d7603-e3a2-44e9-8a89-ded57484e6dd",
+          "title": "The Vvaan: Force of the Forrest",
+          "playbackConfigId": "admin-600d7603-e3a2-44e9-8a89-ded57484e6dd",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/677c2877dbe6de32b4608abb9d5571af14254447.jpg"
+        },
+        {
+          "id": "admin-cdaa551b-bedc-456e-bb1a-686e4bf50cd9",
+          "title": "Bethlehem Kudumba Unit",
+          "playbackConfigId": "admin-cdaa551b-bedc-456e-bb1a-686e4bf50cd9",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/81531f4e71ccb7e5cf3c708b6151fbd522fa5a95.jpg"
+        },
+        {
+          "id": "admin-40b835a3-cd58-4de3-a37c-d3da25499220",
+          "title": "Drishyam: The Conclusion",
+          "playbackConfigId": "admin-40b835a3-cd58-4de3-a37c-d3da25499220",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/61be24ce2d98711fee23cb46b289afe062a20235.jpg"
+        },
+        {
+          "id": "admin-db2402eb-f229-4229-8023-cd4dc6d886a4",
+          "title": "Khalifa",
+          "playbackConfigId": "admin-db2402eb-f229-4229-8023-cd4dc6d886a4",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/5e0f0a02233d5626334475d596d416114425a0c0.jpg"
+        },
+        {
+          "id": "admin-bd9bc0ff-ffc0-45ad-ab54-80b19b4120cc",
+          "title": "Mandaadi",
+          "playbackConfigId": "admin-bd9bc0ff-ffc0-45ad-ab54-80b19b4120cc",
+          "enabled": true,
+          "posterUrl": "https://img1.fodcyy.com/image/b8ef8d5cbc3c81b7465f212d51a4f0511d7915da.jpg"
+        },
+        {
+          "id": "admin-05c4c2cd-1f1c-4a04-816c-f996a88f50b1",
+          "title": "Baththa",
+          "playbackConfigId": "admin-05c4c2cd-1f1c-4a04-816c-f996a88f50b1",
+          "enabled": true,
+          "posterUrl": "https://img1.fhxod.com/image/3e8c3f0ec8988feb07b55aaed1270d6f1f5fa538.jpg"
         }
       ]
     },
