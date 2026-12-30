@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 46,
-  "updatedAt": "2026-12-29",
+  "catalogVersion": 47,
+  "updatedAt": "2026-12-30",
   "categories": [
     {
       "id": "movies",
@@ -321,6 +321,134 @@
           "playbackConfigId": "admin-92235de0-c0f8-4431-b936-8a54ace1797b",
           "enabled": true,
           "season": 4,
+          "episode": 8
+        },
+        {
+          "id": "admin-dd4a396d-4f5c-4dc8-a517-031f0a36b72b",
+          "title": "Dhindora · Lag Gayi",
+          "playbackConfigId": "admin-dd4a396d-4f5c-4dc8-a517-031f0a36b72b",
+          "enabled": true,
+          "season": 1,
+          "episode": 1
+        },
+        {
+          "id": "admin-cde32eb3-f2af-48f4-9f4d-dbce304418a7",
+          "title": "Dhindora · Baasi Roti",
+          "playbackConfigId": "admin-cde32eb3-f2af-48f4-9f4d-dbce304418a7",
+          "enabled": true,
+          "season": 1,
+          "episode": 2
+        },
+        {
+          "id": "admin-22025318-4c73-4082-b27b-30a164754769",
+          "title": "Dhindora · Nano Thug Lenge",
+          "playbackConfigId": "admin-22025318-4c73-4082-b27b-30a164754769",
+          "enabled": true,
+          "season": 1,
+          "episode": 3
+        },
+        {
+          "id": "admin-f2ba7236-3a9b-4173-a1c0-3110a702e463",
+          "title": "Dhindora · Saste Sherlock",
+          "playbackConfigId": "admin-f2ba7236-3a9b-4173-a1c0-3110a702e463",
+          "enabled": true,
+          "season": 1,
+          "episode": 4
+        },
+        {
+          "id": "admin-63dfa98f-7174-41de-b22b-a3828014c4b0",
+          "title": "Dhindora · Erection In Progress",
+          "playbackConfigId": "admin-63dfa98f-7174-41de-b22b-a3828014c4b0",
+          "enabled": true,
+          "season": 1,
+          "episode": 5
+        },
+        {
+          "id": "admin-f108c7b2-4e9e-4ce5-a2dd-09b218de3dc3",
+          "title": "Dhindora · DTYDHTB",
+          "playbackConfigId": "admin-f108c7b2-4e9e-4ce5-a2dd-09b218de3dc3",
+          "enabled": true,
+          "season": 1,
+          "episode": 6
+        },
+        {
+          "id": "admin-55c24972-6783-4eb6-b916-793232f0fb9a",
+          "title": "Dhindora · Toota Ek Taara",
+          "playbackConfigId": "admin-55c24972-6783-4eb6-b916-793232f0fb9a",
+          "enabled": true,
+          "season": 1,
+          "episode": 7
+        },
+        {
+          "id": "admin-600e2f58-cf24-4645-ad12-608143e529ec",
+          "title": "Dhindora · Samay Ka Pahiya",
+          "playbackConfigId": "admin-600e2f58-cf24-4645-ad12-608143e529ec",
+          "enabled": true,
+          "season": 1,
+          "episode": 8
+        },
+        {
+          "id": "admin-3380b199-7742-46d2-811b-7739f6032bbd",
+          "title": "Dhindora · Saajan Chale Sasural",
+          "playbackConfigId": "admin-3380b199-7742-46d2-811b-7739f6032bbd",
+          "enabled": true,
+          "season": 2,
+          "episode": 1
+        },
+        {
+          "id": "admin-c80db7d7-bae4-4550-8e4c-a6ad4e605306",
+          "title": "Dhindora · Lagg Gaye Beta",
+          "playbackConfigId": "admin-c80db7d7-bae4-4550-8e4c-a6ad4e605306",
+          "enabled": true,
+          "season": 2,
+          "episode": 2
+        },
+        {
+          "id": "admin-b9378fbc-9ab4-49f1-863c-04b6915c36e0",
+          "title": "Dhindora · Khela Hobe",
+          "playbackConfigId": "admin-b9378fbc-9ab4-49f1-863c-04b6915c36e0",
+          "enabled": true,
+          "season": 2,
+          "episode": 3
+        },
+        {
+          "id": "admin-cee293ff-0372-4f87-bf82-224dbe3ea44e",
+          "title": "Dhindora · Bho(Gro)cery Waale",
+          "playbackConfigId": "admin-cee293ff-0372-4f87-bf82-224dbe3ea44e",
+          "enabled": true,
+          "season": 2,
+          "episode": 4
+        },
+        {
+          "id": "admin-c82fee7d-342c-4fb0-889c-356f9224400c",
+          "title": "Dhindora · Jiju Please",
+          "playbackConfigId": "admin-c82fee7d-342c-4fb0-889c-356f9224400c",
+          "enabled": true,
+          "season": 2,
+          "episode": 5
+        },
+        {
+          "id": "admin-3ef421b2-1057-4b96-8089-d4ba3175ab37",
+          "title": "Dhindora · OK! OK! OK!",
+          "playbackConfigId": "admin-3ef421b2-1057-4b96-8089-d4ba3175ab37",
+          "enabled": true,
+          "season": 2,
+          "episode": 6
+        },
+        {
+          "id": "admin-99e1ff2d-589f-4d0d-a382-4d244842de0e",
+          "title": "Dhindora · Paasa Palat",
+          "playbackConfigId": "admin-99e1ff2d-589f-4d0d-a382-4d244842de0e",
+          "enabled": true,
+          "season": 2,
+          "episode": 7
+        },
+        {
+          "id": "admin-b51ef083-5861-44c9-801c-f2099d263725",
+          "title": "Dhindora · LA-waaris",
+          "playbackConfigId": "admin-b51ef083-5861-44c9-801c-f2099d263725",
+          "enabled": true,
+          "season": 2,
           "episode": 8
         }
       ]
