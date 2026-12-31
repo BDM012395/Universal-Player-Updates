@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 57,
+  "catalogVersion": 58,
   "updatedAt": "2026-12-31",
   "categories": [
     {
@@ -14196,6 +14196,110 @@
           "playbackConfigId": "admin-2d7924e2-7bfc-4710-a99f-72a375e2004e",
           "enabled": true,
           "posterUrl": "https://img1.bhcxy.com/image/6b3cdf6fcdf7da68b18351f4c9e3a30a4acfca73.jpg"
+        },
+        {
+          "id": "the-sacred-jewel---season-1-s1-e1",
+          "title": "Episode 1",
+          "seriesName": "The Sacred Jewel - Season 1",
+          "season": 1,
+          "seasonName": "Season 1",
+          "episode": 1,
+          "episodeNumber": 1,
+          "episodeTitle": "Episode 1",
+          "playbackConfigId": "c38598e6df5847dcbbaf62bcfb7282b8",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261206/6a575ccec94c.jpg"
+        },
+        {
+          "id": "the-sacred-jewel---season-1-s1-e2",
+          "title": "Episode 2",
+          "seriesName": "The Sacred Jewel - Season 1",
+          "season": 1,
+          "seasonName": "Season 1",
+          "episode": 2,
+          "episodeNumber": 2,
+          "episodeTitle": "Episode 2",
+          "playbackConfigId": "735a149f126c480381ab5be6b7ec4590",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261206/6a575ccec94c.jpg"
+        },
+        {
+          "id": "the-sacred-jewel---season-1-s1-e3",
+          "title": "Episode 3",
+          "seriesName": "The Sacred Jewel - Season 1",
+          "season": 1,
+          "seasonName": "Season 1",
+          "episode": 3,
+          "episodeNumber": 3,
+          "episodeTitle": "Episode 3",
+          "playbackConfigId": "26752b1bd4dd4b67acf25f8c18da7e55",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261206/6a575ccec94c.jpg"
+        },
+        {
+          "id": "the-sacred-jewel---season-1-s1-e4",
+          "title": "Episode 4",
+          "seriesName": "The Sacred Jewel - Season 1",
+          "season": 1,
+          "seasonName": "Season 1",
+          "episode": 4,
+          "episodeNumber": 4,
+          "episodeTitle": "Episode 4",
+          "playbackConfigId": "9149562d3c614ac6a9d0884cb00b8b9c",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261206/6a575ccec94c.jpg"
+        },
+        {
+          "id": "the-sacred-jewel---season-1-s1-e5",
+          "title": "Episode 5",
+          "seriesName": "The Sacred Jewel - Season 1",
+          "season": 1,
+          "seasonName": "Season 1",
+          "episode": 5,
+          "episodeNumber": 5,
+          "episodeTitle": "Episode 5",
+          "playbackConfigId": "f85e8b83cece48db9055fff857a0d830",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261206/6a575ccec94c.jpg"
+        },
+        {
+          "id": "the-sacred-jewel---season-1-s1-e6",
+          "title": "Episode 6",
+          "seriesName": "The Sacred Jewel - Season 1",
+          "season": 1,
+          "seasonName": "Season 1",
+          "episode": 6,
+          "episodeNumber": 6,
+          "episodeTitle": "Episode 6",
+          "playbackConfigId": "43597f03784442448bb3fb3b13ff831d",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261206/6a575ccec94c.jpg"
+        },
+        {
+          "id": "the-sacred-jewel---season-1-s1-e7",
+          "title": "Episode 7",
+          "seriesName": "The Sacred Jewel - Season 1",
+          "season": 1,
+          "seasonName": "Season 1",
+          "episode": 7,
+          "episodeNumber": 7,
+          "episodeTitle": "Episode 7",
+          "playbackConfigId": "5ca6dc6c35604a6fa6f167e7e0c133a4",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261206/6a575ccec94c.jpg"
+        },
+        {
+          "id": "the-sacred-jewel---season-1-s1-e8",
+          "title": "Episode 8",
+          "seriesName": "The Sacred Jewel - Season 1",
+          "season": 1,
+          "seasonName": "Season 1",
+          "episode": 8,
+          "episodeNumber": 8,
+          "episodeTitle": "Episode 8",
+          "playbackConfigId": "f0aa1cd682db4288857693ff6ddab45d",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261206/6a575ccec94c.jpg"
         }
       ]
     }
