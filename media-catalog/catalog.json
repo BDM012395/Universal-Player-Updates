@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 56,
-  "updatedAt": "2026-12-30",
+  "catalogVersion": 57,
+  "updatedAt": "2026-12-31",
   "categories": [
     {
       "id": "movies",
@@ -14,7 +14,12 @@
           "title": "Ramayana: Rise of a Legend",
           "playbackConfigId": "admin-2f0853ab-c224-47f7-b658-70bc2c3c1100",
           "enabled": true,
-          "posterUrl": "https://img1.fodcyy.com/image/7de703a74154ec2bbbb54923eb77381e2ce6c27d.jpg"
+          "posterUrl": "https://img1.fodcyy.com/image/7de703a74154ec2bbbb54923eb77381e2ce6c27d.jpg",
+          "genre": "Action, Adventure, Drama, Fantasy",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Mythology, Epic"
         },
         {
           "id": "admin-83fdb83c-3bb9-4e70-9f59-0adf64c96e4b",
@@ -35,35 +40,60 @@
           "title": "Chor Nikal Ke Bhaga 2",
           "playbackConfigId": "admin-df607e38-baf9-4ecd-8d0a-2808c2cab201",
           "enabled": true,
-          "posterUrl": "https://img1.fhxod.com/image/c4d12dbe88c73df5c0f6d827154ab0b8c819dc6f.jpg"
+          "posterUrl": "https://img1.fhxod.com/image/c4d12dbe88c73df5c0f6d827154ab0b8c819dc6f.jpg",
+          "genre": "Action, Crime, Thriller",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Heist"
         },
         {
           "id": "admin-b7fcbe50-fe23-4793-9c3d-f422daaa36b4",
           "title": "Eetha",
           "playbackConfigId": "admin-b7fcbe50-fe23-4793-9c3d-f422daaa36b4",
           "enabled": true,
-          "posterUrl": "https://img1.bhcxy.com/image/749a9a2827e180be392e291fc4ea52c856e80734.jpg"
+          "posterUrl": "https://img1.bhcxy.com/image/749a9a2827e180be392e291fc4ea52c856e80734.jpg",
+          "genre": "Biography, Drama",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Biographical"
         },
         {
           "id": "admin-d02ea20b-7c5a-4da0-ad31-c01830b8ccdb",
           "title": "Prahaar - The Ujjwal Nikam Story",
           "playbackConfigId": "admin-d02ea20b-7c5a-4da0-ad31-c01830b8ccdb",
           "enabled": true,
-          "posterUrl": "https://img1.fhxod.com/image/1230363b6918cd7cd33831da7c6df3f66846460d.jpg"
+          "posterUrl": "https://img1.fhxod.com/image/1230363b6918cd7cd33831da7c6df3f66846460d.jpg",
+          "genre": "Biography, Crime, Drama",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Courtroom, True Story"
         },
         {
           "id": "admin-eed1a45d-7e04-4fbf-902c-452a32c21abf",
           "title": "Maatrubhumi",
           "playbackConfigId": "admin-eed1a45d-7e04-4fbf-902c-452a32c21abf",
           "enabled": true,
-          "posterUrl": "https://img1.fodcyy.com/image/9164ca8191128ec411065fdbe536b9877a3e9cf3.jpg"
+          "posterUrl": "https://img1.fodcyy.com/image/9164ca8191128ec411065fdbe536b9877a3e9cf3.jpg",
+          "genre": "Action, Drama, War, History",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Military, Historical"
         },
         {
           "id": "admin-d54cb8cf-a9ab-42ba-9885-993bc67d8861",
           "title": "Nayi Naveli",
           "playbackConfigId": "admin-d54cb8cf-a9ab-42ba-9885-993bc67d8861",
           "enabled": true,
-          "posterUrl": "https://img1.fodcyy.com/38847c50-38f9-4f02-a522-2362fce44685.jpeg"
+          "posterUrl": "https://img1.fodcyy.com/38847c50-38f9-4f02-a522-2362fce44685.jpeg",
+          "genre": "Comedy, Drama, Fantasy, Horror",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Supernatural"
         },
         {
           "id": "admin-be88ef52-071c-4d03-b83d-5c7655d68b2e",
@@ -77,14 +107,24 @@
           "title": "Mookuthi Amman 2",
           "playbackConfigId": "admin-4922480f-cdc1-437b-b398-6ecb604810af",
           "enabled": true,
-          "posterUrl": "https://img1.bhcxy.com/6b050172-18ba-430c-aefb-25e027d79a3d.jpeg"
+          "posterUrl": "https://img1.bhcxy.com/6b050172-18ba-430c-aefb-25e027d79a3d.jpeg",
+          "genre": "Comedy, Fantasy, Thriller",
+          "language": "Tamil",
+          "country": "India",
+          "industry": "Kollywood",
+          "tags": "Mythology, Supernatural"
         },
         {
           "id": "admin-9b5bbcea-7803-4ed6-8833-d9634c7ce830",
           "title": "Cocktail 2",
           "playbackConfigId": "admin-9b5bbcea-7803-4ed6-8833-d9634c7ce830",
           "enabled": true,
-          "posterUrl": "https://img1.fodcyy.com/image/1b50e7d7cdd1b06eb410aa1572b2ca5886eb4aba.jpg"
+          "posterUrl": "https://img1.fodcyy.com/image/1b50e7d7cdd1b06eb410aa1572b2ca5886eb4aba.jpg",
+          "genre": "Comedy, Drama, Romance",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Romantic Comedy"
         },
         {
           "id": "admin-326c4bca-329f-4e91-b875-3a9499bc2020",
@@ -126,7 +166,12 @@
           "title": "Hanuman Ansh",
           "playbackConfigId": "admin-186fcaac-d9a7-424c-97c5-1d346e20a1b9",
           "enabled": true,
-          "posterUrl": "https://img1.bhcxy.com/image/d230627d9359b65f60698123194d14a799e98a37.jpg"
+          "posterUrl": "https://img1.bhcxy.com/image/d230627d9359b65f60698123194d14a799e98a37.jpg",
+          "genre": "Adventure, Comedy",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Mythology, Superhero"
         },
         {
           "id": "admin-8098f8a9-0156-48b0-966f-f79fdfe249a8",
@@ -203,7 +248,12 @@
           "title": "O.M Operation Mole (Udhiram: The Blood Wood)",
           "playbackConfigId": "admin-fe233875-803a-48bd-9bcd-27da8f7fbe2e",
           "enabled": true,
-          "posterUrl": "https://img1.fhxod.com/9d3f3d9b-8637-422b-952e-4a22d90e2558.jpeg"
+          "posterUrl": "https://img1.fhxod.com/9d3f3d9b-8637-422b-952e-4a22d90e2558.jpeg",
+          "genre": "Action, Drama, Thriller",
+          "language": "Tamil",
+          "country": "India",
+          "industry": "Kollywood",
+          "tags": "Survival"
         },
         {
           "id": "admin-c8188997-dbc4-4be8-b901-2341e114caad",
@@ -315,7 +365,12 @@
           "title": "Lust Stories 3",
           "playbackConfigId": "admin-fc392659-eb65-4c4f-b2ad-0dd5af3b2a9b",
           "enabled": true,
-          "posterUrl": "https://img1.bhcxy.com/image/af60319bde99657b753bddbc5d7742d80edf78ef.jpg"
+          "posterUrl": "https://img1.bhcxy.com/image/af60319bde99657b753bddbc5d7742d80edf78ef.jpg",
+          "genre": "Drama, Romance",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Anthology"
         },
         {
           "id": "admin-0e56ba84-05c1-49bd-a1f6-705d4268141e",
@@ -336,14 +391,24 @@
           "title": "The Paradise",
           "playbackConfigId": "admin-5640d136-4169-409a-bbe3-9d4e98a4623a",
           "enabled": true,
-          "posterUrl": "https://img1.fodcyy.com/image/536310495c79202b3569bf78f689e9403c4226f3.jpg"
+          "posterUrl": "https://img1.fodcyy.com/image/536310495c79202b3569bf78f689e9403c4226f3.jpg",
+          "genre": "Action, Thriller",
+          "language": "Telugu",
+          "country": "India",
+          "industry": "Tollywood",
+          "tags": "Social Drama"
         },
         {
           "id": "admin-600d7603-e3a2-44e9-8a89-ded57484e6dd",
           "title": "The Vvaan: Force of the Forrest",
           "playbackConfigId": "admin-600d7603-e3a2-44e9-8a89-ded57484e6dd",
           "enabled": true,
-          "posterUrl": "https://img1.fhxod.com/image/677c2877dbe6de32b4608abb9d5571af14254447.jpg"
+          "posterUrl": "https://img1.fhxod.com/image/677c2877dbe6de32b4608abb9d5571af14254447.jpg",
+          "genre": "Thriller",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Supernatural"
         },
         {
           "id": "admin-cdaa551b-bedc-456e-bb1a-686e4bf50cd9",
@@ -357,7 +422,12 @@
           "title": "Drishyam: The Conclusion",
           "playbackConfigId": "admin-40b835a3-cd58-4de3-a37c-d3da25499220",
           "enabled": true,
-          "posterUrl": "https://img1.fodcyy.com/image/61be24ce2d98711fee23cb46b289afe062a20235.jpg"
+          "posterUrl": "https://img1.fodcyy.com/image/61be24ce2d98711fee23cb46b289afe062a20235.jpg",
+          "genre": "Drama, Thriller",
+          "language": "Hindi",
+          "country": "India",
+          "industry": "Bollywood",
+          "tags": "Crime, Mystery"
         },
         {
           "id": "admin-db2402eb-f229-4229-8023-cd4dc6d886a4",
