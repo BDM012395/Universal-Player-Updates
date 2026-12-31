@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 59,
+  "catalogVersion": 60,
   "updatedAt": "2026-12-31",
   "categories": [
     {
@@ -449,6 +449,15 @@
           "playbackConfigId": "admin-05c4c2cd-1f1c-4a04-816c-f996a88f50b1",
           "enabled": true,
           "posterUrl": "https://img1.fhxod.com/image/3e8c3f0ec8988feb07b55aaed1270d6f1f5fa538.jpg"
+        },
+        {
+          "id": "admin-ddcc05e3-114f-4970-9be3-d962f9720e1b",
+          "title": "Vrushakarma",
+          "playbackConfigId": "admin-ddcc05e3-114f-4970-9be3-d962f9720e1b",
+          "enabled": true,
+          "posterUrl": "https://79fc2.a0p3.com/img/vod_pic/20261222/0e31e8e3b942.jpg",
+          "featured": false,
+          "trending": false
         }
       ]
     },
