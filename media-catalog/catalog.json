@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 62,
-  "updatedAt": "2026-12-31",
+  "catalogVersion": 63,
+  "updatedAt": "2027-01-02",
   "categories": [
     {
       "id": "movies",
@@ -485,6 +485,14 @@
           "title": "india",
           "playbackConfigId": "admin-5d062f2f-f1a3-4266-b62c-93fb6129a9f5",
           "enabled": true
+        },
+        {
+          "id": "admin-1847d034-3530-4989-a3fb-f81375fb1cea",
+          "title": "india vs Zimbabwe",
+          "playbackConfigId": "admin-1847d034-3530-4989-a3fb-f81375fb1cea",
+          "enabled": true,
+          "featured": false,
+          "trending": false
         }
       ]
     },
