@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 66,
+  "catalogVersion": 67,
   "updatedAt": "2027-01-02",
   "categories": [
     {
@@ -489,6 +489,15 @@
           "metadataSourceUrl": "https://www.bcci.tv/matches/99495e36-73b6-4bb7-a58a-580bedadb400/india-vs-zimbabwe/match-details",
           "posterUrl": "https://card.cncverse.dpdns.org/?title=One+Day+International&teamA=India&teamB=Zimbabwe&teamAImg=https://img.sofascore.com/api/v1/team/187765/image&teamBImg=https://img.sofascore.com/api/v1/team/187745/image&eventLogo=https://img.sofascore.com/api/v1/unique-tournament/11190/image/dark&time=Jan+03%2C+2027+02%3A00+PM+GMT%2B05%3A30&isLive=false&isEnded=false",
           "description": "IND vs ZIM: India vs Zimbabwe, 1st ODI (Zimbabwe in India 2026/27) at Eden Gardens, Kolkata on 3 January 2027. Live scores, commentary, scorecard, stats and match details. Follow it on the official BCCI Match Centre.",
+          "featured": false,
+          "trending": false
+        },
+        {
+          "id": "admin-d4a16e6a-48f6-4fc4-8a90-8c67fb30167e",
+          "title": "🔜 India vs Zimbabwe",
+          "playbackConfigId": "admin-d4a16e6a-48f6-4fc4-8a90-8c67fb30167e",
+          "enabled": true,
+          "posterUrl": "https://card.cncverse.dpdns.org/?title=One+Day+International&teamA=India&teamB=Zimbabwe&teamAImg=https://img.sofascore.com/api/v1/team/187765/image&teamBImg=https://img.sofascore.com/api/v1/team/187745/image&time=Jan+03%2C+2027+02%3A00+PM+GMT%2B05%3A30&isLive=false&isEnded=false",
           "featured": false,
           "trending": false
         }
