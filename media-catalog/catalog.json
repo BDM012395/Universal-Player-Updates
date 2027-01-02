@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": 63,
+  "catalogVersion": 64,
   "updatedAt": "2027-01-02",
   "categories": [
     {
@@ -491,6 +491,17 @@
           "title": "india vs Zimbabwe",
           "playbackConfigId": "admin-1847d034-3530-4989-a3fb-f81375fb1cea",
           "enabled": true,
+          "featured": false,
+          "trending": false
+        },
+        {
+          "id": "admin-544d2b1f-07b4-4883-bd8e-361210c9e465",
+          "title": "IND vs ZIM: India vs Zimbabwe, 1st ODI, 3 Jan 2027 – Match Details | Zimbabwe in India 2026/27 | Match Centre",
+          "playbackConfigId": "admin-544d2b1f-07b4-4883-bd8e-361210c9e465",
+          "enabled": true,
+          "metadataSourceUrl": "https://www.bcci.tv/matches/99495e36-73b6-4bb7-a58a-580bedadb400/india-vs-zimbabwe/match-details",
+          "posterUrl": "https://www.bcci.tv/matches/99495e36-73b6-4bb7-a58a-580bedadb400/india-vs-zimbabwe/og-image",
+          "description": "IND vs ZIM: India vs Zimbabwe, 1st ODI (Zimbabwe in India 2026/27) at Eden Gardens, Kolkata on 3 January 2027. Live scores, commentary, scorecard, stats and match details. Follow it on the official BCCI Match Centre.",
           "featured": false,
           "trending": false
         }
